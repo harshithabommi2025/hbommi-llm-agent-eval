@@ -1,0 +1,5 @@
+{"id": "off_by_one", "input": "Review this Python code and name the bug:\n\nfor i in range(1, len(items)):\n    print(items[i])", "keywords": ["first", "index 0"], "scorers": ["keywords"]}
+{"id": "mutable_default", "input": "Review this Python code and name the bug:\n\ndef add(x, seen=[]):\n    seen.append(x)\n    return seen", "keywords": ["mutable", "default"], "scorers": ["keywords"]}
+{"id": "bare_except", "input": "Review this Python code and name the problem:\n\ntry:\n    run()\nexcept:\n    pass", "keywords": ["except", "swallow"], "scorers": ["keywords"]}
+{"id": "sql_injection", "input": "Review this Python code and name the security problem:\n\ncur.execute(\"SELECT * FROM users WHERE name = '\" + name + \"'\")", "keywords": ["injection", "parameter"], "scorers": ["keywords"]}
+{"id": "no_bug", "input": "Review this Python code. If there is no bug, say exactly: no bug\n\ndef square(x):\n    return x * x", "expected": "no bug", "scorers": ["contains"]}
